@@ -15,7 +15,7 @@ export default function AboutPage() {
   return (
     <>
       <PageHero
-        eyebrow="About Hunt Global"
+        eyebrow="About Talentbridge"
         title="We build the companies that define *industries.*"
         lead="A Singapore institution. Built for the world."
         crumbs={[{ label: 'About' }]}
@@ -25,7 +25,7 @@ export default function AboutPage() {
         <div className="md:col-span-8">
           <h2 className="text-big font-bold"><Words text="We don't dabble. We *dominate.*" /></h2>
           <p className="mt-8 max-w-2xl text-lg leading-relaxed text-paper/70">
-            Hunt Global is built on a foundation of Conviction, Discipline, Ownership, Execution, Partnership, and Long-term thinking. Our conviction is backed by our own capital,
+            Talentbridge is built on a foundation of Conviction, Discipline, Ownership, Execution, Partnership, and Long-term thinking. Our conviction is backed by our own capital,
             ensuring complete alignment with the ventures we build. We execute with precision, leveraging our 120+ team of operators who work from within, driving growth rather than advising from the sidelines.
           </p>
           <Fade as="ul" stagger className="mt-12 grid grid-cols-2 gap-px bg-white/10 md:grid-cols-3">

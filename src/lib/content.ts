@@ -1,4 +1,4 @@
-// All copy is taken from the live huntglobal.co website. Nothing here is invented.
+// All copy is taken from the live talentbridge.co website. Nothing here is invented.
 
 export type Company = {
   slug: string;
@@ -57,13 +57,13 @@ export const COMPANIES: Company[] = [
     video: '/vid/hero-sunrise.mp4', poster: '/img/sg-night.jpg', foot: 'Global'
   },
   {
-    slug: 'northstar', name: 'Northstar', full: 'Northstar Humanoids and Robotics', cat: 'Humanoids · Robotics',
+    slug: 'skyforge', name: 'Skyforge', full: 'Skyforge Humanoids and Robotics', cat: 'Humanoids · Robotics',
     loc: 'Singapore · Bangalore · San Francisco', logo: null, site: null,
     head: 'Humanoids for industry.',
     desc: 'Humanoid robotics and advanced operational intelligence for industrial environments, orchestrated and governed from Singapore.',
     body: [
-      'Northstar builds humanoid robotics and advanced operational intelligence specifically designed for industrial environments. We combine robust hardware engineering with proprietary AI models to automate physical tasks safely and efficiently.',
-      'Operating from San Francisco and Bangalore, with strict governance and orchestration from Singapore, Northstar represents the convergence of deep-tech talent and institutional capital.'
+      'Skyforge builds humanoid robotics and advanced operational intelligence specifically designed for industrial environments. We combine robust hardware engineering with proprietary AI models to automate physical tasks safely and efficiently.',
+      'Operating from San Francisco and Bangalore, with strict governance and orchestration from Singapore, Skyforge represents the convergence of deep-tech talent and institutional capital.'
     ],
     chips: ['Humanoid robotics', 'Operational intelligence', 'Proprietary AI models', 'Industrial environments'],
     video: '/vid/san-francisco.mp4', poster: '/img/aerial-sf.jpg', foot: 'San Francisco'
@@ -88,9 +88,9 @@ export const company = (slug: string) => COMPANIES.find((c) => c.slug === slug);
 
 export type Practice = { slug: string; t: string; lead: string; p: string; more: string; cos: string[]; img: string };
 export const PRACTICES: Practice[] = [
-  { slug: 'investment', t: 'Investment', lead: 'Permanent Capital.', p: 'We deploy our own patient capital with complete alignment and active ownership.', more: "We invest our own capital, ensuring complete alignment with our ventures. We don't dabble. We dominate.", cos: ['biltflow', 'replaice-technologies', 'huntjobs', 'northstar', 'tribe'], img: '/img/sg-arch.jpg' },
-  { slug: 'venture-building', t: 'Venture Building', lead: 'Operational Depth.', p: 'Our 120+ team works inside every venture — forming companies, developing commercial models and scaling operating infrastructure.', more: 'We build from within, we do not advise from the sidelines.', cos: ['northstar', 'tribe', 'huntjobs'], img: '/img/pr-venture.jpg' },
-  { slug: 'technology-engineering', t: 'Technology & Engineering', lead: 'IP at the Core.', p: 'We build proprietary systems designed to compound — 39+ patents filed across our portfolio.', more: 'With 39+ patents filed across our portfolio, we develop proprietary, patent-protected technology designed to compound into long-term structural advantage.', cos: ['replaice-technologies', 'huntjobs', 'northstar'], img: '/img/pr-tech.jpg' },
+  { slug: 'investment', t: 'Investment', lead: 'Permanent Capital.', p: 'We deploy our own patient capital with complete alignment and active ownership.', more: "We invest our own capital, ensuring complete alignment with our ventures. We don't dabble. We dominate.", cos: ['biltflow', 'replaice-technologies', 'huntjobs', 'skyforge', 'tribe'], img: '/img/sg-arch.jpg' },
+  { slug: 'venture-building', t: 'Venture Building', lead: 'Operational Depth.', p: 'Our 120+ team works inside every venture — forming companies, developing commercial models and scaling operating infrastructure.', more: 'We build from within, we do not advise from the sidelines.', cos: ['skyforge', 'tribe', 'huntjobs'], img: '/img/pr-venture.jpg' },
+  { slug: 'technology-engineering', t: 'Technology & Engineering', lead: 'IP at the Core.', p: 'We build proprietary systems designed to compound — 39+ patents filed across our portfolio.', more: 'With 39+ patents filed across our portfolio, we develop proprietary, patent-protected technology designed to compound into long-term structural advantage.', cos: ['replaice-technologies', 'huntjobs', 'skyforge'], img: '/img/pr-tech.jpg' },
   { slug: 'construction-intelligence', t: 'Construction Intelligence', lead: 'The AI operating system for construction.', p: 'BiltFlow OS™ connects every team, document, estimate, and supplier into one intelligent agentic workflow.', more: 'From site discovery to project closeout.', cos: ['biltflow'], img: '/img/pr-construction.jpg' }
 ];
 export const practice = (slug: string) => PRACTICES.find((p) => p.slug === slug);
@@ -133,19 +133,19 @@ export const POST = {
   d: 'How rigorous MAS and ACRA frameworks accelerate our global AI deployment.',
   year: '2024',
   body: [
-    'Enterprise AI does not fail on capability. It fails on trust. Boards, regulators, and enterprise counterparties do not ask whether a system is intelligent — they ask whether it is governed. This is where Singapore gives Hunt Global a structural advantage.',
+    'Enterprise AI does not fail on capability. It fails on trust. Boards, regulators, and enterprise counterparties do not ask whether a system is intelligent — they ask whether it is governed. This is where Singapore gives Talentbridge a structural advantage.',
     'Operating within the MAS technology risk framework and as an ACRA-registered institution, every platform we build is designed for institutional scrutiny from day one: auditable decision trails, controlled model deployment, and data governance aligned with PDPA and GDPR. Governance is not a constraint on our velocity — it is the reason enterprises deploy our systems at all.',
     'As autonomous systems move from pilots to production across construction, talent, and robotics, the companies that win will be those whose intelligence is matched by their accountability. We build both, from Singapore, for the world.'
   ]
 };
 
 export const SITE = {
-  name: 'Hunt Global',
-  email: 'hello@huntglobal.co',
+  name: 'Talentbridge',
+  email: 'hello@talentbridge.co',
   address: 'Level 8, 2 Venture Drive, Singapore 608526',
   linkedin: 'https://linkedin.com/',
-  legal: 'Hunt Global PTE Ltd',
-  url: 'https://www.huntglobal.co'
+  legal: 'Talentbridge PTE Ltd',
+  url: 'https://www.talentbridge.co'
 };
 
 export const NAV = [

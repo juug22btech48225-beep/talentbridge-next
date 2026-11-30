@@ -15,7 +15,7 @@ export default function Manifesto() {
       <div className="mt-20 grid gap-14 md:mt-32 md:grid-cols-12">
         <Fade className="md:col-span-5 md:col-start-1">
           <p className="max-w-md text-lg leading-relaxed text-paper/75 md:text-xl">
-            We invest our own capital, operate from within, and hold proprietary IP designed to compound. Hunt Global is where permanent capital,
+            We invest our own capital, operate from within, and hold proprietary IP designed to compound. Talentbridge is where permanent capital,
             deep technology and operating teams meet — governed from Singapore, delivered to the world.
           </p>
         </Fade>

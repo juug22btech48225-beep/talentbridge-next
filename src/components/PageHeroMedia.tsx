@@ -34,7 +34,7 @@ export default function PageHeroMedia({
       </div>
       <div className="hm-copy pad relative z-10 pb-14 pt-40 md:pb-20">
         <nav aria-label="Breadcrumb" className="eyebrow mb-8 flex flex-wrap items-center gap-3 text-paper/70">
-          <TLink href="/" className="hover:text-paper">Hunt Global</TLink>
+          <TLink href="/" className="hover:text-paper">Talentbridge</TLink>
           {crumbs.map((c) => (
             <span key={c.label} className="flex items-center gap-3">
               <span className="h-px w-5 bg-white/30" />

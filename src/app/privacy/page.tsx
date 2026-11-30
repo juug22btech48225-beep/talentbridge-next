@@ -14,7 +14,7 @@ export default function PrivacyPage() {
       <PageHero
         eyebrow="Privacy Policy"
         title="Institutional data *governance.*"
-        lead="As an ACRA-registered Singapore institution operating globally, Hunt Global PTE Ltd adheres to the strictest international data protection standards, including the Singapore PDPA and GDPR."
+        lead="As an ACRA-registered Singapore institution operating globally, Talentbridge PTE Ltd adheres to the strictest international data protection standards, including the Singapore PDPA and GDPR."
         crumbs={[{ label: 'Privacy Policy' }]}
       />
       <section className="pad pb-28 md:pb-40">

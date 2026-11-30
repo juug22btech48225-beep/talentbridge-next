@@ -10,7 +10,7 @@ export default function PageHero({
     <section className="pad relative overflow-hidden pb-16 pt-40 md:pb-28 md:pt-56" aria-labelledby="page-h">
       <div className="pointer-events-none absolute -right-[20%] -top-[30%] -z-10 h-[70vmax] w-[70vmax] rounded-full bg-accent/10 blur-[140px]" aria-hidden="true" />
       <nav aria-label="Breadcrumb" className="eyebrow mb-8 flex flex-wrap items-center gap-3">
-        <TLink href="/" className="hover:text-paper">Hunt Global</TLink>
+        <TLink href="/" className="hover:text-paper">Talentbridge</TLink>
         {crumbs.map((c) => (
           <span key={c.label} className="flex items-center gap-3">
             <span className="h-px w-5 bg-white/25" />

@@ -8,7 +8,7 @@ export default function Footer() {
   return (
     <footer className="pad relative overflow-hidden border-t border-white/10 bg-ink pb-8 pt-20 md:pt-28">
       <div className="flex flex-col gap-12 md:flex-row md:items-end md:justify-between">
-        <TLink href="/" aria-label="Hunt Global — home" className="flex items-center gap-5">
+        <TLink href="/" aria-label="Talentbridge — home" className="flex items-center gap-5">
           <Mark className="h-16 w-16 md:h-24 md:w-24" />
           <span className="text-[clamp(2.2rem,6vw,5.5rem)] font-extrabold leading-[0.88] tracking-[-0.045em]">HUNT<br />GLOBAL</span>
         </TLink>

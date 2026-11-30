@@ -41,7 +41,7 @@ export default function PracticesPage() {
           ))}
         </ul>
       </section>
-      <NextLink href="/about" label="About Hunt Global" />
+      <NextLink href="/about" label="About Talentbridge" />
     </>
   );
 }

@@ -15,12 +15,12 @@ const mono = Geist_Mono({ subsets: ['latin'], variable: '--font-mono', display: 
 
 export const metadata: Metadata = {
   metadataBase: new URL('http://localhost:3073'),
-  title: { default: 'Hunt Global — Building companies for an autonomous world', template: '%s — Hunt Global' },
-  description: "Hunt Global is Singapore's global technology holding group. We invest our own capital, operate from within, and hold proprietary IP designed to compound.",
+  title: { default: 'Talentbridge — Building companies for an autonomous world', template: '%s — Talentbridge' },
+  description: "Talentbridge is Singapore's global technology holding group. We invest our own capital, operate from within, and hold proprietary IP designed to compound.",
   openGraph: {
-    title: 'Hunt Global — Building companies for an autonomous world',
+    title: 'Talentbridge — Building companies for an autonomous world',
     description: 'A Singapore institution. Built for the world.',
-    siteName: 'Hunt Global', type: 'website', images: ['/img/aerial-singapore.jpg']
+    siteName: 'Talentbridge', type: 'website', images: ['/img/aerial-singapore.jpg']
   },
   twitter: { card: 'summary_large_image' },
   icons: { icon: '/icon.svg' }

@@ -1,4 +1,4 @@
-/** The Hunt Global monogram, taken from huntglobal.co. */
+/** The Talentbridge monogram, taken from talentbridge.co. */
 export default function Mark({ className = '', accent = true }: { className?: string; accent?: boolean }) {
   return (
     <svg viewBox="0 0 520 490" className={className} fill="currentColor" aria-hidden="true">

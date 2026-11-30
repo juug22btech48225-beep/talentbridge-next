@@ -1,4 +1,4 @@
-# Hunt Global — cinematic redesign (local)
+# Talentbridge — cinematic redesign (local)
 
 Next.js 15 (App Router) + Tailwind 3 + GSAP/ScrollTrigger + Lenis + Framer Motion + lucide-react.
 Not deployed. Run locally:
@@ -7,8 +7,8 @@ Not deployed. Run locally:
     npm run dev      # http://localhost:3073
     npm run build && npm start
 
-All copy lives in `src/lib/content.ts` and comes from the live huntglobal.co pages; nothing is invented.
-Media in `public/` (city footage, aerials, logos) was pulled from huntglobal.co.
+All copy lives in `src/lib/content.ts` and comes from the live talentbridge.co pages; nothing is invented.
+Media in `public/` (city footage, aerials, logos) was pulled from talentbridge.co.
 
 Routes: `/`, `/work`, `/work/[slug]`, `/practices`, `/practices/[slug]`, `/about`, `/regions`,
 `/insights`, `/insights/institutional-ai`, `/careers`, `/contact`, `/privacy`, `/terms`.

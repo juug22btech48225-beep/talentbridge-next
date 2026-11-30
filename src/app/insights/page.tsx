@@ -7,13 +7,13 @@ import { POST } from '@/lib/content';
 
 export const metadata: Metadata = {
   title: 'Insights',
-  description: 'Research, updates, and market perspectives from the Hunt Global portfolio.'
+  description: 'Research, updates, and market perspectives from the Talentbridge portfolio.'
 };
 
 export default function InsightsPage() {
   return (
     <>
-      <PageHero eyebrow="Insights" title="Research & *perspectives.*" lead="Research, updates, and market perspectives from the Hunt Global portfolio." crumbs={[{ label: 'Insights' }]} />
+      <PageHero eyebrow="Insights" title="Research & *perspectives.*" lead="Research, updates, and market perspectives from the Talentbridge portfolio." crumbs={[{ label: 'Insights' }]} />
       <section className="pad pb-28 md:pb-44" aria-label="Articles">
         <Fade>
           <TLink href={`/insights/${POST.slug}`} data-cursor="Read" className="group grid gap-8 border-y border-white/15 py-12 md:grid-cols-12 md:py-16">

@@ -5,7 +5,7 @@ import NextLink from '@/components/NextLink';
 
 export const metadata: Metadata = {
   title: 'Terms & Conditions',
-  description: 'Terms of use for the Hunt Global platform and corporate resources.'
+  description: 'Terms of use for the Talentbridge platform and corporate resources.'
 };
 
 export default function TermsPage() {
@@ -14,13 +14,13 @@ export default function TermsPage() {
       <PageHero
         eyebrow="Terms & Conditions"
         title="Terms of *use.*"
-        lead="These terms govern your use of the Hunt Global platform and corporate resources. Hunt Global PTE Ltd is a Singapore-based investment holding company operating within the robust MAS framework."
+        lead="These terms govern your use of the Talentbridge platform and corporate resources. Talentbridge PTE Ltd is a Singapore-based investment holding company operating within the robust MAS framework."
         crumbs={[{ label: 'Terms & Conditions' }]}
       />
       <section className="pad pb-28 md:pb-40">
         <Fade className="max-w-2xl">
           <h2 className="mb-5 text-3xl font-bold tracking-tight">Intellectual property</h2>
-          <p className="text-lg leading-relaxed text-paper/70">All proprietary technology, including patents filed across our portfolio (Biltflow, Replaice, HuntJobs, Northstar), are protected intellectual property.</p>
+          <p className="text-lg leading-relaxed text-paper/70">All proprietary technology, including patents filed across our portfolio (Biltflow, Replaice, HuntJobs, Skyforge), are protected intellectual property.</p>
         </Fade>
       </section>
       <NextLink href="/privacy" label="Privacy Policy" />

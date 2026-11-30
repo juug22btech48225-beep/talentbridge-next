@@ -22,9 +22,9 @@ export default function CareersPage() {
           <h2 className="text-big font-bold"><Words text="Extreme conviction. Operational *depth.*" /></h2>
           <div className="mt-8 max-w-2xl space-y-5 text-lg leading-relaxed text-paper/70">
             <p>We seek individuals with extreme conviction, operational depth, and a desire to build from within.</p>
-            <p>Whether in engineering at our Bangalore innovation center, enterprise partnerships in Sydney or London, robotics in San Francisco, or group strategy in Singapore, a career at Hunt Global means complete alignment with the ventures you scale.</p>
+            <p>Whether in engineering at our Bangalore innovation center, enterprise partnerships in Sydney or London, robotics in San Francisco, or group strategy in Singapore, a career at Talentbridge means complete alignment with the ventures you scale.</p>
           </div>
-          <a href="mailto:hello@huntglobal.co?subject=Careers%20at%20Hunt%20Global" className="btn-pill btn-solid mt-10">Contact our talent team <ArrowUpRight size={16} /></a>
+          <a href="mailto:hello@talentbridge.co?subject=Careers%20at%20Hunt%20Global" className="btn-pill btn-solid mt-10">Contact our talent team <ArrowUpRight size={16} /></a>
         </div>
       </section>
       <section className="pad pb-28 md:pb-40" aria-label="Locations">

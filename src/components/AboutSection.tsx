@@ -33,14 +33,14 @@ export default function AboutSection() {
   return (
     <section ref={root} className="relative overflow-hidden py-24 md:py-40" aria-labelledby="about-h">
       <div className="pad">
-        <p className="eyebrow mb-6 flex items-center gap-3"><span className="inline-block h-px w-10 bg-accent" />About Hunt Global</p>
+        <p className="eyebrow mb-6 flex items-center gap-3"><span className="inline-block h-px w-10 bg-accent" />About Talentbridge</p>
         <h2 id="about-h" className="text-mega max-w-[13ch] font-bold">
           <Words text="A Singapore *institution.* Built for the world." />
         </h2>
       </div>
 
       <div className="ab-big pointer-events-none mt-10 select-none whitespace-nowrap text-[clamp(7rem,26vw,26rem)] font-extrabold leading-none tracking-[-0.06em] outline-text" aria-hidden="true">
-        HUNT GLOBAL — HUNT GLOBAL
+        TALENTBRIDGE — TALENTBRIDGE
       </div>
 
       <div className="pad mt-16 grid gap-12 md:mt-24 md:grid-cols-12 md:gap-8">

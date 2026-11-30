@@ -28,7 +28,7 @@ export default function Header() {
   return (
     <>
       <header className="pad fixed inset-x-0 top-0 z-[80] flex items-center justify-between py-5 text-white mix-blend-difference md:py-7">
-        <TLink href="/" className="flex items-center gap-3" aria-label="Hunt Global — home">
+        <TLink href="/" className="flex items-center gap-3" aria-label="Talentbridge — home">
           <Mark className="h-8 w-8" accent={false} />
           <span className="hidden font-sans text-[0.8rem] font-extrabold leading-[0.95] tracking-[0.16em] sm:block">HUNT<br />GLOBAL</span>
         </TLink>
@@ -86,7 +86,7 @@ export default function Header() {
                 initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0, transition: { delay: 0.7, duration: 0.8 } }} exit={{ opacity: 0 }}
               >
                 <div>
-                  <p className="eyebrow mb-3">Hunt Global</p>
+                  <p className="eyebrow mb-3">Talentbridge</p>
                   <p className="max-w-xs leading-relaxed text-paper/80">Singapore&apos;s global technology holding group. A Singapore institution. Built for the world.</p>
                 </div>
                 <div className="space-y-2">
